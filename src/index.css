@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Nunito', 'Cairo', system-ui, -apple-system, sans-serif;
+    background-color: #FFF9EE;
+    color: #1E293B;
+    -webkit-tap-highlight-color: transparent;
+    overscroll-behavior-y: contain;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Fredoka', 'Nunito', system-ui, sans-serif;
+  }
+
+  .font-darija {
+    font-family: 'Cairo', 'Nunito', system-ui, sans-serif;
+  }
+}
+
+@keyframes floatSlow {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-6px); }
+}
+
+@keyframes biboJump {
+  0%, 100% { transform: translateY(0px) scale(1); }
+  40% { transform: translateY(-12px) scale(1.04); }
+  70% { transform: translateY(-4px) scale(1.01); }
+}
+
+@keyframes biboTalkBob {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  25% { transform: translateY(-3px) rotate(-2deg); }
+  75% { transform: translateY(-2px) rotate(2deg); }
+}
+
+@keyframes biboMouthTalk {
+  0%, 100% { transform: scaleY(0.35); }
+  50% { transform: scaleY(1.15); }
+}
+
+@keyframes gentleWiggle {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(-4deg); }
+  75% { transform: rotate(4deg); }
+}
+
+.animate-float-slow {
+  animation: floatSlow 3.5s ease-in-out infinite;
+}
+
+.animate-bibo-jump {
+  animation: biboJump 0.75s ease-in-out infinite;
+}
+
+.animate-bibo-talk {
+  animation: biboTalkBob 0.35s ease-in-out infinite;
+}
+
+.animate-bibo-mouth {
+  transform-origin: center;
+  animation: biboMouthTalk 0.24s ease-in-out infinite;
+}
+
+.animate-gentle-wiggle {
+  animation: gentleWiggle 0.45s ease-in-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-slow,
+  .animate-bibo-jump,
+  .animate-bibo-talk,
+  .animate-bibo-mouth,
+  .animate-gentle-wiggle {
+    animation: none !important;
+  }
+}

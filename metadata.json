@@ -1,0 +1,8 @@
+{
+  "name": "Remix My Little English Adventure",
+  "description": "An interactive Darija-to-English cartoon learning adventure with Bibo for 3-year-old Moroccan children.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

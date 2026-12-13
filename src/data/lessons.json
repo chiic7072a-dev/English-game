@@ -1,0 +1,928 @@
+{
+  "worlds": [
+    {
+      "id": "animals",
+      "englishTitle": "Animals",
+      "darijaTitle": "الحيوانات",
+      "themeBg": "#ECFDF5",
+      "themeCard": "#FFFFFF",
+      "themeBorder": "#6EE7B7",
+      "themeAccent": "#10B981",
+      "bannerImage": "/src/assets/images/world_animals_meadow_1797091191259.jpg",
+      "words": [
+        {
+          "id": "cat",
+          "worldId": "animals",
+          "english": "Cat",
+          "darija": "قطة",
+          "darijaTranslit": "Qetta",
+          "darijaIntro": "شوف مزيان! هادي قطة!",
+          "darijaAssoc": "قطة بالإنجليزية كنقولو CAT!",
+          "darijaFindPrompt": "فين هي CAT؟",
+          "darijaRetryPrompt": "أوووه، قربتي! جرب مرة أخرى! فين هي CAT؟",
+          "darijaBravo": "برافو عليك! جواب صحيح! CAT!",
+          "audio": {
+            "english": "/audio/english/cat.mp3",
+            "darijaIntro": "/audio/darija/cat_intro.mp3",
+            "darijaAssoc": "/audio/darija/cat_assoc.mp3",
+            "darijaFind": "/audio/darija/cat_find.mp3"
+          }
+        },
+        {
+          "id": "dog",
+          "worldId": "animals",
+          "english": "Dog",
+          "darija": "كلب",
+          "darijaTranslit": "Kelb",
+          "darijaIntro": "شوف مزيان! هادا كلب!",
+          "darijaAssoc": "كلب بالإنجليزية كنقولو DOG!",
+          "darijaFindPrompt": "فين هو DOG؟",
+          "darijaRetryPrompt": "أوووه، قربتي! جرب مرة أخرى! فين هو DOG؟",
+          "darijaBravo": "برافو عليك! جواب صحيح! DOG!",
+          "audio": {
+            "english": "/audio/english/dog.mp3",
+            "darijaIntro": "/audio/darija/dog_intro.mp3",
+            "darijaAssoc": "/audio/darija/dog_assoc.mp3",
+            "darijaFind": "/audio/darija/dog_find.mp3"
+          }
+        },
+        {
+          "id": "cow",
+          "worldId": "animals",
+          "english": "Cow",
+          "darija": "بقرة",
+          "darijaTranslit": "Begra",
+          "darijaIntro": "شوف مزيان! هادي بقرة!",
+          "darijaAssoc": "بقرة بالإنجليزية كنقولو COW!",
+          "darijaFindPrompt": "فين هي COW؟",
+          "darijaRetryPrompt": "أوووه، قربتي! جرب مرة أخرى! فين هي COW؟",
+          "darijaBravo": "برافو عليك! جواب صحيح! COW!",
+          "audio": {
+            "english": "/audio/english/cow.mp3",
+            "darijaIntro": "/audio/darija/cow_intro.mp3",
+            "darijaAssoc": "/audio/darija/cow_assoc.mp3",
+            "darijaFind": "/audio/darija/cow_find.mp3"
+          }
+        },
+        {
+          "id": "sheep",
+          "worldId": "animals",
+          "english": "Sheep",
+          "darija": "خروف",
+          "darijaTranslit": "Kharouf",
+          "darijaIntro": "شوف مزيان! هادا خروف!",
+          "darijaAssoc": "خروف بالإنجليزية كنقولو SHEEP!",
+          "darijaFindPrompt": "فين هو SHEEP؟",
+          "darijaRetryPrompt": "أوووه، قربتي! جرب مرة أخرى! فين هو SHEEP؟",
+          "darijaBravo": "برافو عليك! جواب صحيح! SHEEP!",
+          "audio": {
+            "english": "/audio/english/sheep.mp3",
+            "darijaIntro": "/audio/darija/sheep_intro.mp3",
+            "darijaAssoc": "/audio/darija/sheep_assoc.mp3",
+            "darijaFind": "/audio/darija/sheep_find.mp3"
+          }
+        },
+        {
+          "id": "lion",
+          "worldId": "animals",
+          "english": "Lion",
+          "darija": "أسد",
+          "darijaTranslit": "Asad",
+          "darijaIntro": "شوف مزيان! هادا أسد!",
+          "darijaAssoc": "أسد بالإنجليزية كنقولو LION!",
+          "darijaFindPrompt": "فين هو LION؟",
+          "darijaRetryPrompt": "أوووه، قربتي! جرب مرة أخرى! فين هو LION؟",
+          "darijaBravo": "برافو عليك! جواب صحيح! LION!",
+          "audio": {
+            "english": "/audio/english/lion.mp3",
+            "darijaIntro": "/audio/darija/lion_intro.mp3",
+            "darijaAssoc": "/audio/darija/lion_assoc.mp3",
+            "darijaFind": "/audio/darija/lion_find.mp3"
+          }
+        },
+        {
+          "id": "elephant",
+          "worldId": "animals",
+          "english": "Elephant",
+          "darija": "فيل",
+          "darijaTranslit": "Fil",
+          "darijaIntro": "شوف مزيان! هادا فيل!",
+          "darijaAssoc": "فيل بالإنجليزية كنقولو ELEPHANT!",
+          "darijaFindPrompt": "فين هو ELEPHANT؟",
+          "darijaRetryPrompt": "أوووه، قربتي! جرب مرة أخرى! فين هو ELEPHANT؟",
+          "darijaBravo": "برافو عليك! جواب صحيح! ELEPHANT!",
+          "audio": {
+            "english": "/audio/english/elephant.mp3",
+            "darijaIntro": "/audio/darija/elephant_intro.mp3",
+            "darijaAssoc": "/audio/darija/elephant_assoc.mp3",
+            "darijaFind": "/audio/darija/elephant_find.mp3"
+          }
+        },
+        {
+          "id": "bird",
+          "worldId": "animals",
+          "english": "Bird",
+          "darija": "عصفور",
+          "darijaTranslit": "Osfour",
+          "darijaIntro": "شوف مزيان! هادا عصفور!",
+          "darijaAssoc": "عصفور بالإنجليزية كنقولو BIRD!",
+          "darijaFindPrompt": "فين هو BIRD؟",
+          "darijaRetryPrompt": "أوووه، قربتي! جرب مرة أخرى! فين هو BIRD؟",
+          "darijaBravo": "برافو عليك! جواب صحيح! BIRD!",
+          "audio": {
+            "english": "/audio/english/bird.mp3",
+            "darijaIntro": "/audio/darija/bird_intro.mp3",
+            "darijaAssoc": "/audio/darija/bird_assoc.mp3",
+            "darijaFind": "/audio/darija/bird_find.mp3"
+          }
+        },
+        {
+          "id": "fish",
+          "worldId": "animals",
+          "english": "Fish",
+          "darija": "حوتة",
+          "darijaTranslit": "Houta",
+          "darijaIntro": "شوف مزيان! هادي حوتة!",
+          "darijaAssoc": "حوتة بالإنجليزية كنقولو FISH!",
+          "darijaFindPrompt": "فين هي FISH؟",
+          "darijaRetryPrompt": "أوووه، قربتي! جرب مرة أخرى! فين هي FISH؟",
+          "darijaBravo": "برافو عليك! جواب صحيح! FISH!",
+          "audio": {
+            "english": "/audio/english/fish.mp3",
+            "darijaIntro": "/audio/darija/fish_intro.mp3",
+            "darijaAssoc": "/audio/darija/fish_assoc.mp3",
+            "darijaFind": "/audio/darija/fish_find.mp3"
+          }
+        },
+        {
+          "id": "rabbit",
+          "worldId": "animals",
+          "english": "Rabbit",
+          "darija": "أرنب",
+          "darijaTranslit": "Arnab",
+          "darijaIntro": "شوف مزيان! هادا أرنب!",
+          "darijaAssoc": "أرنب بالإنجليزية كنقولو RABBIT!",
+          "darijaFindPrompt": "فين هو RABBIT؟",
+          "darijaRetryPrompt": "أوووه، قربتي! جرب مرة أخرى! فين هو RABBIT؟",
+          "darijaBravo": "برافو عليك! جواب صحيح! RABBIT!",
+          "audio": {
+            "english": "/audio/english/rabbit.mp3",
+            "darijaIntro": "/audio/darija/rabbit_intro.mp3",
+            "darijaAssoc": "/audio/darija/rabbit_assoc.mp3",
+            "darijaFind": "/audio/darija/rabbit_find.mp3"
+          }
+        },
+        {
+          "id": "horse",
+          "worldId": "animals",
+          "english": "Horse",
+          "darija": "حصان",
+          "darijaTranslit": "Hisan",
+          "darijaIntro": "شوف مزيان! هادا حصان!",
+          "darijaAssoc": "حصان بالإنجليزية كنقولو HORSE!",
+          "darijaFindPrompt": "فين هو HORSE؟",
+          "darijaRetryPrompt": "أوووه، قربتي! جرب مرة أخرى! فين هو HORSE؟",
+          "darijaBravo": "برافو عليك! جواب صحيح! HORSE!",
+          "audio": {
+            "english": "/audio/english/horse.mp3",
+            "darijaIntro": "/audio/darija/horse_intro.mp3",
+            "darijaAssoc": "/audio/darija/horse_assoc.mp3",
+            "darijaFind": "/audio/darija/horse_find.mp3"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fruits",
+      "englishTitle": "Fruits",
+      "darijaTitle": "الفواكه",
+      "themeBg": "#FFF7ED",
+      "themeCard": "#FFFFFF",
+      "themeBorder": "#FDBA74",
+      "themeAccent": "#F97316",
+      "bannerImage": "/src/assets/images/world_fruits_orchard_1797091191796.jpg",
+      "words": [
+        {
+          "id": "apple",
+          "worldId": "fruits",
+          "english": "Apple",
+          "darija": "تفاحة",
+          "darijaTranslit": "Tuffaha",
+          "darijaIntro": "شوف مزيان! هادي تفاحة!",
+          "darijaAssoc": "تفاحة بالإنجليزية كنقولو APPLE!",
+          "darijaFindPrompt": "فين هي APPLE؟",
+          "darijaRetryPrompt": "أوووه، قربتي! جرب مرة أخرى! فين هي APPLE؟",
+          "darijaBravo": "برافو عليك! جواب صحيح! APPLE!",
+          "audio": {
+            "english": "/audio/english/apple.mp3",
+            "darijaIntro": "/audio/darija/apple_intro.mp3",
+            "darijaAssoc": "/audio/darija/apple_assoc.mp3",
+            "darijaFind": "/audio/darija/apple_find.mp3"
+          }
+        },
+        {
+          "id": "banana",
+          "worldId": "fruits",
+          "english": "Banana",
+          "darija": "موزة",
+          "darijaTranslit": "Mawza",
+          "darijaIntro": "شوف مزيان! هادي موزة!",
+          "darijaAssoc": "موزة بالإنجليزية كنقولو BANANA!",
+          "darijaFindPrompt": "فين هي BANANA؟",
+          "darijaRetryPrompt": "أوووه، قربتي! جرب مرة أخرى! فين هي BANANA؟",
+          "darijaBravo": "برافو عليك! جواب صحيح! BANANA!",
+          "audio": {
+            "english": "/audio/english/banana.mp3",
+            "darijaIntro": "/audio/darija/banana_intro.mp3",
+            "darijaAssoc": "/audio/darija/banana_assoc.mp3",
+            "darijaFind": "/audio/darija/banana_find.mp3"
+          }
+        },
+        {
+          "id": "orange",
+          "worldId": "fruits",
+          "english": "Orange",
+          "darija": "برتقالة",
+          "darijaTranslit": "Burtuqala",
+          "darijaIntro": "شوف مزيان! هادي برتقالة!",
+          "darijaAssoc": "برتقالة بالإنجليزية كنقولو ORANGE!",
+          "darijaFindPrompt": "فين هي ORANGE؟",
+          "darijaRetryPrompt": "أوووه، قربتي! جرب مرة أخرى! فين هي ORANGE؟",
+          "darijaBravo": "برافو عليك! جواب صحيح! ORANGE!",
+          "audio": {
+            "english": "/audio/english/orange.mp3",
+            "darijaIntro": "/audio/darija/orange_intro.mp3",
+            "darijaAssoc": "/audio/darija/orange_assoc.mp3",
+            "darijaFind": "/audio/darija/orange_find.mp3"
+          }
+        },
+        {
+          "id": "strawberry",
+          "worldId": "fruits",
+          "english": "Strawberry",
+          "darija": "فراولة",
+          "darijaTranslit": "Farawla",
+          "darijaIntro": "شوف مزيان! هادي فراولة!",
+          "darijaAssoc": "فراولة بالإنجليزية كنقولو STRAWBERRY!",
+          "darijaFindPrompt": "فين هي STRAWBERRY؟",
+          "darijaRetryPrompt": "أوووه، قربتي! جرب مرة أخرى! فين هي STRAWBERRY؟",
+          "darijaBravo": "برافو عليك! جواب صحيح! STRAWBERRY!",
+          "audio": {
+            "english": "/audio/english/strawberry.mp3",
+            "darijaIntro": "/audio/darija/strawberry_intro.mp3",
+            "darijaAssoc": "/audio/darija/strawberry_assoc.mp3",
+            "darijaFind": "/audio/darija/strawberry_find.mp3"
+          }
+        },
+        {
+          "id": "watermelon",
+          "worldId": "fruits",
+          "english": "Watermelon",
+          "darija": "دلاح",
+          "darijaTranslit": "Dellah",
+          "darijaIntro": "شوف مزيان! هادا دلاح!",
+          "darijaAssoc": "دلاح بالإنجليزية كنقولو WATERMELON!",
+          "darijaFindPrompt": "فين هو WATERMELON؟",
+          "darijaRetryPrompt": "أوووه، قربتي! جرب مرة أخرى! فين هو WATERMELON؟",
+          "darijaBravo": "برافو عليك! جواب صحيح! WATERMELON!",
+          "audio": {
+            "english": "/audio/english/watermelon.mp3",
+            "darijaIntro": "/audio/darija/watermelon_intro.mp3",
+            "darijaAssoc": "/audio/darija/watermelon_assoc.mp3",
+            "darijaFind": "/audio/darija/watermelon_find.mp3"
+          }
+        },
+        {
+          "id": "grapes",
+          "worldId": "fruits",
+          "english": "Grapes",
+          "darija": "عنب",
+          "darijaTranslit": "Inab",
+          "darijaIntro": "شوف مزيان! هادا عنب!",
+          "darijaAssoc": "عنب بالإنجليزية كنقولو GRAPES!",
+          "darijaFindPrompt": "فين هو GRAPES؟",
+          "darijaRetryPrompt": "أوووه، قربتي! جرب مرة أخرى! فين هو GRAPES؟",
+          "darijaBravo": "برافو عليك! جواب صحيح! GRAPES!",
+          "audio": {
+            "english": "/audio/english/grapes.mp3",
+            "darijaIntro": "/audio/darija/grapes_intro.mp3",
+            "darijaAssoc": "/audio/darija/grapes_assoc.mp3",
+            "darijaFind": "/audio/darija/grapes_find.mp3"
+          }
+        }
+      ]
+    },
+    {
+      "id": "colors",
+      "englishTitle": "Colors",
+      "darijaTitle": "الألوان",
+      "themeBg": "#FDF2F8",
+      "themeCard": "#FFFFFF",
+      "themeBorder": "#F9A8D4",
+      "themeAccent": "#EC4899",
+      "words": [
+        {
+          "id": "red",
+          "worldId": "colors",
+          "english": "Red",
+          "darija": "حمر",
+          "darijaTranslit": "Hmer",
+          "darijaIntro": "شوف مزيان! هادا اللون حمر!",
+          "darijaAssoc": "حمر بالإنجليزية كنقولو RED!",
+          "darijaFindPrompt": "فين هو RED؟",
+          "darijaRetryPrompt": "أوووه، قربتي! جرب مرة أخرى! فين هو RED؟",
+          "darijaBravo": "برافو عليك! جواب صحيح! RED!",
+          "colorHex": "#EF4444",
+          "audio": {
+            "english": "/audio/english/red.mp3",
+            "darijaIntro": "/audio/darija/red_intro.mp3",
+            "darijaAssoc": "/audio/darija/red_assoc.mp3",
+            "darijaFind": "/audio/darija/red_find.mp3"
+          }
+        },
+        {
+          "id": "blue",
+          "worldId": "colors",
+          "english": "Blue",
+          "darija": "زرق",
+          "darijaTranslit": "Zreq",
+          "darijaIntro": "شوف مزيان! هادا اللون زرق!",
+          "darijaAssoc": "زرق بالإنجليزية كنقولو BLUE!",
+          "darijaFindPrompt": "فين هو BLUE؟",
+          "darijaRetryPrompt": "أوووه، قربتي! جرب مرة أخرى! فين هو BLUE؟",
+          "darijaBravo": "برافو عليك! جواب صحيح! BLUE!",
+          "colorHex": "#3B82F6",
+          "audio": {
+            "english": "/audio/english/blue.mp3",
+            "darijaIntro": "/audio/darija/blue_intro.mp3",
+            "darijaAssoc": "/audio/darija/blue_assoc.mp3",
+            "darijaFind": "/audio/darija/blue_find.mp3"
+          }
+        },
+        {
+          "id": "green",
+          "worldId": "colors",
+          "english": "Green",
+          "darija": "خضر",
+          "darijaTranslit": "Khder",
+          "darijaIntro": "شوف مزيان! هادا اللون خضر!",
+          "darijaAssoc": "خضر بالإنجليزية كنقولو GREEN!",
+          "darijaFindPrompt": "فين هو GREEN؟",
+          "darijaRetryPrompt": "أوووه، قربتي! جرب مرة أخرى! فين هو GREEN؟",
+          "darijaBravo": "برافو عليك! جواب صحيح! GREEN!",
+          "colorHex": "#22C55E",
+          "audio": {
+            "english": "/audio/english/green.mp3",
+            "darijaIntro": "/audio/darija/green_intro.mp3",
+            "darijaAssoc": "/audio/darija/green_assoc.mp3",
+            "darijaFind": "/audio/darija/green_find.mp3"
+          }
+        },
+        {
+          "id": "yellow",
+          "worldId": "colors",
+          "english": "Yellow",
+          "darija": "صفر",
+          "darijaTranslit": "Sfer",
+          "darijaIntro": "شوف مزيان! هادا اللون صفر!",
+          "darijaAssoc": "صفر بالإنجليزية كنقولو YELLOW!",
+          "darijaFindPrompt": "فين هو YELLOW؟",
+          "darijaRetryPrompt": "أوووه، قربتي! جرب مرة أخرى! فين هو YELLOW؟",
+          "darijaBravo": "برافو عليك! جواب صحيح! YELLOW!",
+          "colorHex": "#FACC15",
+          "audio": {
+            "english": "/audio/english/yellow.mp3",
+            "darijaIntro": "/audio/darija/yellow_intro.mp3",
+            "darijaAssoc": "/audio/darija/yellow_assoc.mp3",
+            "darijaFind": "/audio/darija/yellow_find.mp3"
+          }
+        },
+        {
+          "id": "black",
+          "worldId": "colors",
+          "english": "Black",
+          "darija": "كحل",
+          "darijaTranslit": "Khel",
+          "darijaIntro": "شوف مزيان! هادا اللون كحل!",
+          "darijaAssoc": "كحل بالإنجليزية كنقولو BLACK!",
+          "darijaFindPrompt": "فين هو BLACK؟",
+          "darijaRetryPrompt": "أوووه، قربتي! جرب مرة أخرى! فين هو BLACK؟",
+          "darijaBravo": "برافو عليك! جواب صحيح! BLACK!",
+          "colorHex": "#1E293B",
+          "audio": {
+            "english": "/audio/english/black.mp3",
+            "darijaIntro": "/audio/darija/black_intro.mp3",
+            "darijaAssoc": "/audio/darija/black_assoc.mp3",
+            "darijaFind": "/audio/darija/black_find.mp3"
+          }
+        },
+        {
+          "id": "white",
+          "worldId": "colors",
+          "english": "White",
+          "darija": "بيض",
+          "darijaTranslit": "Byed",
+          "darijaIntro": "شوف مزيان! هادا اللون بيض!",
+          "darijaAssoc": "بيض بالإنجليزية كنقولو WHITE!",
+          "darijaFindPrompt": "فين هو WHITE؟",
+          "darijaRetryPrompt": "أوووه، قربتي! جرب مرة أخرى! فين هو WHITE؟",
+          "darijaBravo": "برافو عليك! جواب صحيح! WHITE!",
+          "colorHex": "#FFFFFF",
+          "audio": {
+            "english": "/audio/english/white.mp3",
+            "darijaIntro": "/audio/darija/white_intro.mp3",
+            "darijaAssoc": "/audio/darija/white_assoc.mp3",
+            "darijaFind": "/audio/darija/white_find.mp3"
+          }
+        }
+      ]
+    },
+    {
+      "id": "vehicles",
+      "englishTitle": "Vehicles",
+      "darijaTitle": "المركبات",
+      "themeBg": "#EFF6FF",
+      "themeCard": "#FFFFFF",
+      "themeBorder": "#93C5FD",
+      "themeAccent": "#3B82F6",
+      "bannerImage": "/src/assets/images/world_vehicles_town_1797091191505.jpg",
+      "words": [
+        {
+          "id": "car",
+          "worldId": "vehicles",
+          "english": "Car",
+          "darija": "طوموبيل",
+          "darijaTranslit": "Tomobil",
+          "darijaIntro": "شوف مزيان! هادي طوموبيل!",
+          "darijaAssoc": "طوموبيل بالإنجليزية كنقولو CAR!",
+          "darijaFindPrompt": "فين هي CAR؟",
+          "darijaRetryPrompt": "أوووه، قربتي! جرب مرة أخرى! فين هي CAR؟",
+          "darijaBravo": "برافو عليك! جواب صحيح! CAR!",
+          "audio": {
+            "english": "/audio/english/car.mp3",
+            "darijaIntro": "/audio/darija/car_intro.mp3",
+            "darijaAssoc": "/audio/darija/car_assoc.mp3",
+            "darijaFind": "/audio/darija/car_find.mp3"
+          }
+        },
+        {
+          "id": "bus",
+          "worldId": "vehicles",
+          "english": "Bus",
+          "darija": "كار",
+          "darijaTranslit": "Kar",
+          "darijaIntro": "شوف مزيان! هادا كار!",
+          "darijaAssoc": "كار بالإنجليزية كنقولو BUS!",
+          "darijaFindPrompt": "فين هو BUS؟",
+          "darijaRetryPrompt": "أوووه، قربتي! جرب مرة أخرى! فين هو BUS؟",
+          "darijaBravo": "برافو عليك! جواب صحيح! BUS!",
+          "audio": {
+            "english": "/audio/english/bus.mp3",
+            "darijaIntro": "/audio/darija/bus_intro.mp3",
+            "darijaAssoc": "/audio/darija/bus_assoc.mp3",
+            "darijaFind": "/audio/darija/bus_find.mp3"
+          }
+        },
+        {
+          "id": "bicycle",
+          "worldId": "vehicles",
+          "english": "Bicycle",
+          "darija": "بيكالة",
+          "darijaTranslit": "Bikala",
+          "darijaIntro": "شوف مزيان! هادي بيكالة!",
+          "darijaAssoc": "بيكالة بالإنجليزية كنقولو BICYCLE!",
+          "darijaFindPrompt": "فين هي BICYCLE؟",
+          "darijaRetryPrompt": "أوووه، قربتي! جرب مرة أخرى! فين هي BICYCLE؟",
+          "darijaBravo": "برافو عليك! جواب صحيح! BICYCLE!",
+          "audio": {
+            "english": "/audio/english/bicycle.mp3",
+            "darijaIntro": "/audio/darija/bicycle_intro.mp3",
+            "darijaAssoc": "/audio/darija/bicycle_assoc.mp3",
+            "darijaFind": "/audio/darija/bicycle_find.mp3"
+          }
+        },
+        {
+          "id": "airplane",
+          "worldId": "vehicles",
+          "english": "Airplane",
+          "darija": "طيارة",
+          "darijaTranslit": "Tiyara",
+          "darijaIntro": "شوف مزيان! هادي طيارة!",
+          "darijaAssoc": "طيارة بالإنجليزية كنقولو AIRPLANE!",
+          "darijaFindPrompt": "فين هي AIRPLANE؟",
+          "darijaRetryPrompt": "أوووه، قربتي! جرب مرة أخرى! فين هي AIRPLANE؟",
+          "darijaBravo": "برافو عليك! جواب صحيح! AIRPLANE!",
+          "audio": {
+            "english": "/audio/english/airplane.mp3",
+            "darijaIntro": "/audio/darija/airplane_intro.mp3",
+            "darijaAssoc": "/audio/darija/airplane_assoc.mp3",
+            "darijaFind": "/audio/darija/airplane_find.mp3"
+          }
+        },
+        {
+          "id": "train",
+          "worldId": "vehicles",
+          "english": "Train",
+          "darija": "تران",
+          "darijaTranslit": "Tran",
+          "darijaIntro": "شوف مزيان! هادا تران!",
+          "darijaAssoc": "تران بالإنجليزية كنقولو TRAIN!",
+          "darijaFindPrompt": "فين هو TRAIN؟",
+          "darijaRetryPrompt": "أوووه، قربتي! جرب مرة أخرى! فين هو TRAIN؟",
+          "darijaBravo": "برافو عليك! جواب صحيح! TRAIN!",
+          "audio": {
+            "english": "/audio/english/train.mp3",
+            "darijaIntro": "/audio/darija/train_intro.mp3",
+            "darijaAssoc": "/audio/darija/train_assoc.mp3",
+            "darijaFind": "/audio/darija/train_find.mp3"
+          }
+        }
+      ]
+    },
+    {
+      "id": "body",
+      "englishTitle": "My Body",
+      "darijaTitle": "جسمي",
+      "themeBg": "#FEFCE8",
+      "themeCard": "#FFFFFF",
+      "themeBorder": "#FDE047",
+      "themeAccent": "#EAB308",
+      "words": [
+        {
+          "id": "head",
+          "worldId": "body",
+          "english": "Head",
+          "darija": "راس",
+          "darijaTranslit": "Ras",
+          "darijaIntro": "شوف مزيان! هادا راس!",
+          "darijaAssoc": "راس بالإنجليزية كنقولو HEAD!",
+          "darijaFindPrompt": "فين هو HEAD؟",
+          "darijaRetryPrompt": "أوووه، قربتي! جرب مرة أخرى! فين هو HEAD؟",
+          "darijaBravo": "برافو عليك! جواب صحيح! HEAD!",
+          "audio": {
+            "english": "/audio/english/head.mp3",
+            "darijaIntro": "/audio/darija/head_intro.mp3",
+            "darijaAssoc": "/audio/darija/head_assoc.mp3",
+            "darijaFind": "/audio/darija/head_find.mp3"
+          }
+        },
+        {
+          "id": "eyes",
+          "worldId": "body",
+          "english": "Eyes",
+          "darija": "عينين",
+          "darijaTranslit": "Aynin",
+          "darijaIntro": "شوف مزيان! هادو عينين!",
+          "darijaAssoc": "عينين بالإنجليزية كنقولو EYES!",
+          "darijaFindPrompt": "فين هما EYES؟",
+          "darijaRetryPrompt": "أوووه، قربتي! جرب مرة أخرى! فين هما EYES؟",
+          "darijaBravo": "برافو عليك! جواب صحيح! EYES!",
+          "audio": {
+            "english": "/audio/english/eyes.mp3",
+            "darijaIntro": "/audio/darija/eyes_intro.mp3",
+            "darijaAssoc": "/audio/darija/eyes_assoc.mp3",
+            "darijaFind": "/audio/darija/eyes_find.mp3"
+          }
+        },
+        {
+          "id": "nose",
+          "worldId": "body",
+          "english": "Nose",
+          "darija": "نيف",
+          "darijaTranslit": "Nif",
+          "darijaIntro": "شوف مزيان! هادا نيف!",
+          "darijaAssoc": "نيف بالإنجليزية كنقولو NOSE!",
+          "darijaFindPrompt": "فين هو NOSE؟",
+          "darijaRetryPrompt": "أوووه، قربتي! جرب مرة أخرى! فين هو NOSE؟",
+          "darijaBravo": "برافو عليك! جواب صحيح! NOSE!",
+          "audio": {
+            "english": "/audio/english/nose.mp3",
+            "darijaIntro": "/audio/darija/nose_intro.mp3",
+            "darijaAssoc": "/audio/darija/nose_assoc.mp3",
+            "darijaFind": "/audio/darija/nose_find.mp3"
+          }
+        },
+        {
+          "id": "mouth",
+          "worldId": "body",
+          "english": "Mouth",
+          "darija": "فم",
+          "darijaTranslit": "Fumm",
+          "darijaIntro": "شوف مزيان! هادا فم!",
+          "darijaAssoc": "فم بالإنجليزية كنقولو MOUTH!",
+          "darijaFindPrompt": "فين هو MOUTH؟",
+          "darijaRetryPrompt": "أوووه، قربتي! جرب مرة أخرى! فين هو MOUTH؟",
+          "darijaBravo": "برافو عليك! جواب صحيح! MOUTH!",
+          "audio": {
+            "english": "/audio/english/mouth.mp3",
+            "darijaIntro": "/audio/darija/mouth_intro.mp3",
+            "darijaAssoc": "/audio/darija/mouth_assoc.mp3",
+            "darijaFind": "/audio/darija/mouth_find.mp3"
+          }
+        },
+        {
+          "id": "hand",
+          "worldId": "body",
+          "english": "Hand",
+          "darija": "يد",
+          "darijaTranslit": "Yedd",
+          "darijaIntro": "شوف مزيان! هادي يد!",
+          "darijaAssoc": "يد بالإنجليزية كنقولو HAND!",
+          "darijaFindPrompt": "فين هي HAND؟",
+          "darijaRetryPrompt": "أوووه، قربتي! جرب مرة أخرى! فين هي HAND؟",
+          "darijaBravo": "برافو عليك! جواب صحيح! HAND!",
+          "audio": {
+            "english": "/audio/english/hand.mp3",
+            "darijaIntro": "/audio/darija/hand_intro.mp3",
+            "darijaAssoc": "/audio/darija/hand_assoc.mp3",
+            "darijaFind": "/audio/darija/hand_find.mp3"
+          }
+        },
+        {
+          "id": "foot",
+          "worldId": "body",
+          "english": "Foot",
+          "darija": "رجل",
+          "darijaTranslit": "Rjel",
+          "darijaIntro": "شوف مزيان! هادي رجل!",
+          "darijaAssoc": "رجل بالإنجليزية كنقولو FOOT!",
+          "darijaFindPrompt": "فين هي FOOT؟",
+          "darijaRetryPrompt": "أوووه، قربتي! جرب مرة أخرى! فين هي FOOT؟",
+          "darijaBravo": "برافو عليك! جواب صحيح! FOOT!",
+          "audio": {
+            "english": "/audio/english/foot.mp3",
+            "darijaIntro": "/audio/darija/foot_intro.mp3",
+            "darijaAssoc": "/audio/darija/foot_assoc.mp3",
+            "darijaFind": "/audio/darija/foot_find.mp3"
+          }
+        }
+      ]
+    },
+    {
+      "id": "family",
+      "englishTitle": "Family",
+      "darijaTitle": "عائلتي",
+      "themeBg": "#FFF1F2",
+      "themeCard": "#FFFFFF",
+      "themeBorder": "#FDA4AF",
+      "themeAccent": "#F43F5E",
+      "bannerImage": "/src/assets/images/world_cozy_home_1797091194054.jpg",
+      "words": [
+        {
+          "id": "mother",
+          "worldId": "family",
+          "english": "Mother",
+          "darija": "ماما",
+          "darijaTranslit": "Mama",
+          "darijaIntro": "شوف مزيان! هادي ماما!",
+          "darijaAssoc": "ماما بالإنجليزية كنقولو MOTHER!",
+          "darijaFindPrompt": "فين هي MOTHER؟",
+          "darijaRetryPrompt": "أوووه، قربتي! جرب مرة أخرى! فين هي MOTHER؟",
+          "darijaBravo": "برافو عليك! جواب صحيح! MOTHER!",
+          "audio": {
+            "english": "/audio/english/mother.mp3",
+            "darijaIntro": "/audio/darija/mother_intro.mp3",
+            "darijaAssoc": "/audio/darija/mother_assoc.mp3",
+            "darijaFind": "/audio/darija/mother_find.mp3"
+          }
+        },
+        {
+          "id": "father",
+          "worldId": "family",
+          "english": "Father",
+          "darija": "بابا",
+          "darijaTranslit": "Baba",
+          "darijaIntro": "شوف مزيان! هادا بابا!",
+          "darijaAssoc": "بابا بالإنجليزية كنقولو FATHER!",
+          "darijaFindPrompt": "فين هو FATHER؟",
+          "darijaRetryPrompt": "أوووه، قربتي! جرب مرة أخرى! فين هو FATHER؟",
+          "darijaBravo": "برافو عليك! جواب صحيح! FATHER!",
+          "audio": {
+            "english": "/audio/english/father.mp3",
+            "darijaIntro": "/audio/darija/father_intro.mp3",
+            "darijaAssoc": "/audio/darija/father_assoc.mp3",
+            "darijaFind": "/audio/darija/father_find.mp3"
+          }
+        },
+        {
+          "id": "baby",
+          "worldId": "family",
+          "english": "Baby",
+          "darija": "بيبي",
+          "darijaTranslit": "Bebe",
+          "darijaIntro": "شوف مزيان! هادا بيبي!",
+          "darijaAssoc": "بيبي بالإنجليزية كنقولو BABY!",
+          "darijaFindPrompt": "فين هو BABY؟",
+          "darijaRetryPrompt": "أوووه، قربتي! جرب مرة أخرى! فين هو BABY؟",
+          "darijaBravo": "برافو عليك! جواب صحيح! BABY!",
+          "audio": {
+            "english": "/audio/english/baby.mp3",
+            "darijaIntro": "/audio/darija/baby_intro.mp3",
+            "darijaAssoc": "/audio/darija/baby_assoc.mp3",
+            "darijaFind": "/audio/darija/baby_find.mp3"
+          }
+        },
+        {
+          "id": "brother",
+          "worldId": "family",
+          "english": "Brother",
+          "darija": "خويا",
+          "darijaTranslit": "Khoya",
+          "darijaIntro": "شوف مزيان! هادا خويا!",
+          "darijaAssoc": "خويا بالإنجليزية كنقولو BROTHER!",
+          "darijaFindPrompt": "فين هو BROTHER؟",
+          "darijaRetryPrompt": "أوووه، قربتي! جرب مرة أخرى! فين هو BROTHER؟",
+          "darijaBravo": "برافو عليك! جواب صحيح! BROTHER!",
+          "audio": {
+            "english": "/audio/english/brother.mp3",
+            "darijaIntro": "/audio/darija/brother_intro.mp3",
+            "darijaAssoc": "/audio/darija/brother_assoc.mp3",
+            "darijaFind": "/audio/darija/brother_find.mp3"
+          }
+        },
+        {
+          "id": "sister",
+          "worldId": "family",
+          "english": "Sister",
+          "darija": "ختي",
+          "darijaTranslit": "Khti",
+          "darijaIntro": "شوف مزيان! هادي ختي!",
+          "darijaAssoc": "ختي بالإنجليزية كنقولو SISTER!",
+          "darijaFindPrompt": "فين هي SISTER؟",
+          "darijaRetryPrompt": "أوووه، قربتي! جرب مرة أخرى! فين هي SISTER؟",
+          "darijaBravo": "برافو عليك! جواب صحيح! SISTER!",
+          "audio": {
+            "english": "/audio/english/sister.mp3",
+            "darijaIntro": "/audio/darija/sister_intro.mp3",
+            "darijaAssoc": "/audio/darija/sister_assoc.mp3",
+            "darijaFind": "/audio/darija/sister_find.mp3"
+          }
+        }
+      ]
+    },
+    {
+      "id": "objects",
+      "englishTitle": "Everyday Objects",
+      "darijaTitle": "أشياء كل يوم",
+      "themeBg": "#F0FDFA",
+      "themeCard": "#FFFFFF",
+      "themeBorder": "#5EEAD4",
+      "themeAccent": "#14B8A6",
+      "bannerImage": "/src/assets/images/world_cozy_home_1797091194054.jpg",
+      "words": [
+        {
+          "id": "ball",
+          "worldId": "objects",
+          "english": "Ball",
+          "darija": "كورة",
+          "darijaTranslit": "Koura",
+          "darijaIntro": "شوف مزيان! هادي كورة!",
+          "darijaAssoc": "كورة بالإنجليزية كنقولو BALL!",
+          "darijaFindPrompt": "فين هي BALL؟",
+          "darijaRetryPrompt": "أوووه، قربتي! جرب مرة أخرى! فين هي BALL؟",
+          "darijaBravo": "برافو عليك! جواب صحيح! BALL!",
+          "audio": {
+            "english": "/audio/english/ball.mp3",
+            "darijaIntro": "/audio/darija/ball_intro.mp3",
+            "darijaAssoc": "/audio/darija/ball_assoc.mp3",
+            "darijaFind": "/audio/darija/ball_find.mp3"
+          }
+        },
+        {
+          "id": "chair",
+          "worldId": "objects",
+          "english": "Chair",
+          "darija": "كرسي",
+          "darijaTranslit": "Korsi",
+          "darijaIntro": "شوف مزيان! هادا كرسي!",
+          "darijaAssoc": "كرسي بالإنجليزية كنقولو CHAIR!",
+          "darijaFindPrompt": "فين هو CHAIR؟",
+          "darijaRetryPrompt": "أوووه، قربتي! جرب مرة أخرى! فين هو CHAIR؟",
+          "darijaBravo": "برافو عليك! جواب صحيح! CHAIR!",
+          "audio": {
+            "english": "/audio/english/chair.mp3",
+            "darijaIntro": "/audio/darija/chair_intro.mp3",
+            "darijaAssoc": "/audio/darija/chair_assoc.mp3",
+            "darijaFind": "/audio/darija/chair_find.mp3"
+          }
+        },
+        {
+          "id": "bed",
+          "worldId": "objects",
+          "english": "Bed",
+          "darija": "ناموسية",
+          "darijaTranslit": "Namoussiya",
+          "darijaIntro": "شوف مزيان! هادي ناموسية!",
+          "darijaAssoc": "ناموسية بالإنجليزية كنقولو BED!",
+          "darijaFindPrompt": "فين هي BED؟",
+          "darijaRetryPrompt": "أوووه، قربتي! جرب مرة أخرى! فين هي BED؟",
+          "darijaBravo": "برافو عليك! جواب صحيح! BED!",
+          "audio": {
+            "english": "/audio/english/bed.mp3",
+            "darijaIntro": "/audio/darija/bed_intro.mp3",
+            "darijaAssoc": "/audio/darija/bed_assoc.mp3",
+            "darijaFind": "/audio/darija/bed_find.mp3"
+          }
+        },
+        {
+          "id": "book",
+          "worldId": "objects",
+          "english": "Book",
+          "darija": "كتاب",
+          "darijaTranslit": "Ktab",
+          "darijaIntro": "شوف مزيان! هادا كتاب!",
+          "darijaAssoc": "كتاب بالإنجليزية كنقولو BOOK!",
+          "darijaFindPrompt": "فين هو BOOK؟",
+          "darijaRetryPrompt": "أوووه، قربتي! جرب مرة أخرى! فين هو BOOK؟",
+          "darijaBravo": "برافو عليك! جواب صحيح! BOOK!",
+          "audio": {
+            "english": "/audio/english/book.mp3",
+            "darijaIntro": "/audio/darija/book_intro.mp3",
+            "darijaAssoc": "/audio/darija/book_assoc.mp3",
+            "darijaFind": "/audio/darija/book_find.mp3"
+          }
+        },
+        {
+          "id": "cup",
+          "worldId": "objects",
+          "english": "Cup",
+          "darija": "كاس",
+          "darijaTranslit": "Kas",
+          "darijaIntro": "شوف مزيان! هادا كاس!",
+          "darijaAssoc": "كاس بالإنجليزية كنقولو CUP!",
+          "darijaFindPrompt": "فين هو CUP؟",
+          "darijaRetryPrompt": "أوووه، قربتي! جرب مرة أخرى! فين هو CUP؟",
+          "darijaBravo": "برافو عليك! جواب صحيح! CUP!",
+          "audio": {
+            "english": "/audio/english/cup.mp3",
+            "darijaIntro": "/audio/darija/cup_intro.mp3",
+            "darijaAssoc": "/audio/darija/cup_assoc.mp3",
+            "darijaFind": "/audio/darija/cup_find.mp3"
+          }
+        },
+        {
+          "id": "shoes",
+          "worldId": "objects",
+          "english": "Shoes",
+          "darija": "صباط",
+          "darijaTranslit": "Sebbat",
+          "darijaIntro": "شوف مزيان! هادا صباط!",
+          "darijaAssoc": "صباط بالإنجليزية كنقولو SHOES!",
+          "darijaFindPrompt": "فين هو SHOES؟",
+          "darijaRetryPrompt": "أوووه، قربتي! جرب مرة أخرى! فين هو SHOES؟",
+          "darijaBravo": "برافو عليك! جواب صحيح! SHOES!",
+          "audio": {
+            "english": "/audio/english/shoes.mp3",
+            "darijaIntro": "/audio/darija/shoes_intro.mp3",
+            "darijaAssoc": "/audio/darija/shoes_assoc.mp3",
+            "darijaFind": "/audio/darija/shoes_find.mp3"
+          }
+        }
+      ]
+    }
+  ],
+  "stickers": [
+    {
+      "id": "sticker_star_explorer",
+      "titleEn": "Bibo Explorer",
+      "titleDarija": "مكتشف بيبو",
+      "iconKey": "cat",
+      "requiredStars": 3
+    },
+    {
+      "id": "sticker_fruit_lover",
+      "titleEn": "Fruit Basket",
+      "titleDarija": "سلة الفواكه",
+      "iconKey": "apple",
+      "requiredStars": 6
+    },
+    {
+      "id": "sticker_rainbow",
+      "titleEn": "Color Artist",
+      "titleDarija": "فنان الألوان",
+      "iconKey": "red",
+      "requiredStars": 10
+    },
+    {
+      "id": "sticker_pilot",
+      "titleEn": "Sky Pilot",
+      "titleDarija": "طيار صغير",
+      "iconKey": "airplane",
+      "requiredStars": 15
+    },
+    {
+      "id": "sticker_family_heart",
+      "titleEn": "Happy Family",
+      "titleDarija": "عائلة سعيدة",
+      "iconKey": "mother",
+      "requiredStars": 22
+    },
+    {
+      "id": "sticker_champion",
+      "titleEn": "English Champion",
+      "titleDarija": "بطل الإنجليزية",
+      "iconKey": "lion",
+      "requiredStars": 30
+    }
+  ]
+}
